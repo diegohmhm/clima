@@ -1,0 +1,8 @@
+pandas
+numpy
+sqlalchemy
+python-dotenv
+pymysql
+requests
+openpyxl
+python-dateutil
