@@ -1,0 +1,48 @@
+============================
+Ejecutando ETL: Tue Nov 18 00:12:39 -05 2025
+Traceback (most recent call last):
+  File "/Volumes/HD/python/climaETL/etl.py", line 2, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Ejecución finalizada: Tue Nov 18 00:12:39 -05 2025
+============================
+============================
+Ejecutando ETL: Tue Nov 18 00:14:25 -05 2025
+Iniciando ETL...
+DataFrame a insertar:
+   city  temperature  humidity    weather
+0  Lima        17.72        82  clear sky
+Datos insertados correctamente en la tabla 'weather_data'.
+✔ Datos agregados en exports/clima_Lima.xlsx, hoja 2025-11-18
+DataFrame a insertar:
+    city  temperature  humidity     weather
+0  Cusco         9.13        76  few clouds
+Datos insertados correctamente en la tabla 'weather_data'.
+✔ Datos agregados en exports/clima_Cusco.xlsx, hoja 2025-11-18
+DataFrame a insertar:
+       city  temperature  humidity    weather
+0  Arequipa        11.04        53  clear sky
+Datos insertados correctamente en la tabla 'weather_data'.
+✔ Datos agregados en exports/clima_Arequipa.xlsx, hoja 2025-11-18
+Ejecución finalizada: Tue Nov 18 00:14:28 -05 2025
+============================
+============================
+Ejecutando ETL: Tue Nov 18 00:14:40 -05 2025
+Iniciando ETL...
+DataFrame a insertar:
+   city  temperature  humidity    weather
+0  Lima        17.72        82  clear sky
+Datos insertados correctamente en la tabla 'weather_data'.
+✔ Datos agregados en exports/clima_Lima.xlsx, hoja 2025-11-18
+DataFrame a insertar:
+    city  temperature  humidity     weather
+0  Cusco         9.13        76  few clouds
+Datos insertados correctamente en la tabla 'weather_data'.
+✔ Datos agregados en exports/clima_Cusco.xlsx, hoja 2025-11-18
+DataFrame a insertar:
+       city  temperature  humidity    weather
+0  Arequipa        11.04        53  clear sky
+Datos insertados correctamente en la tabla 'weather_data'.
+✔ Datos agregados en exports/clima_Arequipa.xlsx, hoja 2025-11-18
+Ejecución finalizada: Tue Nov 18 00:14:42 -05 2025
+============================

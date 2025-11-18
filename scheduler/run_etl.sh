@@ -1,22 +1,19 @@
 #!/bin/bash
-# etl.sh - Script para ejecutar el ETL automáticamente desde cron
+# run_etl.sh - Ejecutar ETL desde cron
 
-# Directorio de tu proyecto
 PROJECT_DIR="/Volumes/HD/python/climaETL"
+LOG_FILE="$PROJECT_DIR/log_$(date +%Y-%m-%d).log"
 
-# Archivo de log
-LOG_FILE="$PROJECT_DIR/log_$(date +%Y-%m-%d).log"  # Log por día
-
-# Registrar fecha y hora de ejecución
 echo "============================" >> "$LOG_FILE"
 echo "Ejecutando ETL: $(date)" >> "$LOG_FILE"
 
-# Cambiar al directorio del proyecto
-cd "$PROJECT_DIR" || { echo "No se pudo acceder al directorio $PROJECT_DIR" >> "$LOG_FILE"; exit 1; }
+cd "$PROJECT_DIR" || exit 1
 
-# Ejecutar el script de Python y redirigir salida estándar y errores al log
-/usr/bin/python3 etl.py >> "$LOG_FILE" 2>&1
+# 🔥 ACTIVAR EL ENTORNO VIRTUAL
+source "$PROJECT_DIR/venv/bin/activate"
 
-# Mensaje de finalización
+# Ejecutar Python del venv
+python etl.py >> "$LOG_FILE" 2>&1
+
 echo "Ejecución finalizada: $(date)" >> "$LOG_FILE"
 echo "============================" >> "$LOG_FILE"
